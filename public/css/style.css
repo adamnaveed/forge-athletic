@@ -251,7 +251,9 @@ input:focus, select:focus, textarea:focus { border-color: var(--lime); outline: 
   .site-nav ul a { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); }
   .section { padding: 60px 0; }
   .section-head { display: block; } .section-head .arrow-link { display: inline-block; margin-top: 16px; }
-  .session { grid-template-columns: 70px 1fr; } .s-action { grid-column: 1 / -1; text-align: left; margin-top: 12px; padding-left: 70px; }
+  .session { display: block; position: relative; padding: 20px 0 20px 80px; }
+  .s-time { position: absolute; left: 0; top: 22px; }
+  .s-action { text-align: left; margin-top: 12px; }
   .s-time strong { font-size: 24px; }
   .program-grid, .coach-grid, .form-row, .dash-stats { grid-template-columns: 1fr; }
   .program { border-right: 0; min-height: 0; } .program .num { margin-bottom: 30px; }
